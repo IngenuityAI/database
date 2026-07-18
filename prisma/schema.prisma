@@ -48,6 +48,7 @@ model Message {
   id String @id @default(ulid())
   role MessageRole
   content String
+  isGenerating Boolean @default(false)
   chatId String
 
   chat Chat @relation(fields: [chatId], references: [id])
