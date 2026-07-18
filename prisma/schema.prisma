@@ -1,6 +1,6 @@
 generator typescriptInterfaces {
   provider  = "prisma-generator-typescript-interfaces"
-  output    = "../../web/generated/prisma/interfaces.ts"
+  output    = "../../../apps/web/generated/prisma/interfaces.ts"
   enumType  = "enum"
   dateType  = "string"
 }
