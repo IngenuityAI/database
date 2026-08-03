@@ -44,11 +44,19 @@ enum MessageRole {
   ASSISTANT
 }
 
+enum MessageStatus {
+  IN_QUEUE
+  PARSING
+  THINKING
+  GENERATING
+  DONE
+}
+
 model Message {
   id String @id @default(ulid())
   role MessageRole
   content String
-  isGenerating Boolean @default(false)
+  status MessageStatus?
   chatId String
 
   chat Chat @relation(fields: [chatId], references: [id])
