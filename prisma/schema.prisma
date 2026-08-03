@@ -42,6 +42,7 @@ enum MessageRole {
   SYSTEM
   USER
   ASSISTANT
+  TOOL
 }
 
 enum MessageStatus {
@@ -55,7 +56,7 @@ enum MessageStatus {
 model Message {
   id String @id @default(ulid())
   role MessageRole
-  content String
+  content Json 
   status MessageStatus?
   chatId String
 
